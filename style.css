@@ -1,0 +1,38 @@
+*{margin:0; padding: 0;box-sizing: border-box;}
+html {scroll-behavior: smooth;}
+body {background: #080b14; color:#ffffff; font-family: Arial, Helvetica, sans-serif; overflow-x: hidden;}
+body {font-family: 'Inter', sans-serif;font-weight: 700;}
+:root {--gold:#d6b36a; --navy:#101a36; --blue:#243f73; --dark:#080b14; --gray:#b6bdcc; }
+.navbar {min-height: 85px; padding: 20px 7%; display:flex; justify-content: space-between; align-items: center; background:#292929; border-bottom: 1px solid rgba(255,255,255,0.08); position:sticky; top:0; z-index:1000;}
+.logo span {color:var(--gold)}
+.navbar nav {display:flex; align-items: center; gap:30px;}
+.navbar nav a {text-decoration: none; color:#e5e5e5; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; transition: 0.3s; }
+.navbar nav a:hover {color: var(--gold)}
+.hero {min-height: 650px; display:flex; align-items: center; position:relative; padding: 100px 10%; background: radial-gradient(circle at 85% 25%, rgba(75, 107, 175, 0.35), transparent 40%); linear-gradient(135deg, #233e70, #101b38 75%, #080b14)}
+.hero-content{ max-width:}
+.eyebrow {color: var(--gold); font-size: 13px; font-weight: bold; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 25px;}
+.hero h1 {font-size: clamp(55px, 8vw, 105px); font-weight: 800; line-height: 0.98; letter-spacing: -4px; margin-bottom: 25px;}
+.hero h2 {color: var(--gold); font-size: 30px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 25px;}
+.hero-description { max-width: 750px; font-size: 20px; line-height: 1.8; color:#d5dceb; margin-bottom: 35px;}
+.button {display: inline-flex;align-items: center;gap: 15px;text-decoration: none;background: var(--gold);color: #111827;padding: 16px 26px;border-radius: 4px;font-size: 15px;font-weight: bold;letter-spacing: 1px;transition: 0.3s ease;}
+.button span {font-size: 20px;}
+.button-outline {background: transparent;color: white;border: 1px solid var(--gold);}.button-outline:hover {background: var(--gold);color: #111827;}
+.hero-number{position: absolute; right: 7%; bottom: 35px; font-size: 12px; letter-spacing: 3px; color: #aab5ca;}
+.hero-number span {color: var(--gold)}
+.intro{text-align:center; padding:120px 10%; background:#080b14;}
+.intro h2 {font-weight: clamp(35px,5vw,60px); line-height: 1.2; margin-bottom: 30px;}
+.intro h2 span{color:var(--gold)}
+.intro-text{max-height: 800px; margin:auto; font-size: 19px; line-height: 1.9; color:var(--gray)}
+.text-link{display:inline-block; margin-top: 35px; color:var(gold); text-decoration: none; font-weight:bold; letter-spacing: 1px; transition:0.3s;}
+.text-link:hover{transform:translateX(5px);}
+.features{padding:100px 8%; background:linear-gradient(180deg, #101a36, #080b14);}
+.section-heading{text-align:center; margin-bottom: 60px;}
+.section-heading h2{font-size:clamp(35px,5vw,55px);}
+.card-grid{display:grid; grid-template-columns: repeat(3,1fr); gap:25px}
+.feature-card{display:flex; flex-direction:column; min-height: 320px; padding: 35px; background: rgba(255,255,255,0); border: 1px solid rgba(255,255,255,0); border-radius: 8px; text-decoration: none; color:white; transition: 0.35s ease;}
+.feature-card:hover {transform:translateY(-8px); background: rgba(255,255,255,0);}
+.card-number{color:var(--gold); font-size:15px; letter-spacing: 3px; margin-bottom: 35px; }
+.feature-card h3 {font-size: 25px; margin-bottom:20px;}  
+.feature-card p { font-size:16px; line-height: 1.8; color:var(gray);}
+.card-link {color:var(--gold);margin-top: auto; padding-top: 30px; font-weight: bold;}
+.closing {text-align: center; }
