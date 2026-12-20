@@ -3,11 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Ragazzo Bobt</title>
+    <title>About Ragazzo Bob</title>
  <link rel="stylesheet" href="style.css">
 </head>
+
+<script>document.addEventListener("DOMContentLoaded",function(){const toggle=document.getElementById("theme-toggle");if(!toggle)return;const savedTheme=localStorage.getItem("website-theme");if(savedTheme==="light"){document.body.classList.add("light-mode");}function updateButton(){toggle.textContent=document.body.classList.contains("light-mode")?"☾ Dark Mode":"☀ Light Mode";}updateButton();toggle.addEventListener("click",function(){document.body.classList.toggle("light-mode");const theme=document.body.classList.contains("light-mode")?"light":"dark";localStorage.setItem("website-theme",theme);updateButton();});});</script>
+<div class="gold-particles"></div>
+<div class="scroll-meteor"></div><script>const meteor=document.querySelector(".scroll-meteor");function moveMeteor(){const maxScroll=document.documentElement.scrollHeight-window.innerHeight;const progress=maxScroll>0?window.scrollY/maxScroll:0;meteor.style.left=(window.innerWidth+50-progress*(window.innerWidth+200))+"px";}window.addEventListener("scroll",moveMeteor);window.addEventListener("resize",moveMeteor);moveMeteor();</script>
 <body>
-    <header class="navbar">
+<header class="navbar">
         <a href="index.html" class="logo">
             Local<span>Legends</span>
         </a>
@@ -18,18 +22,70 @@
         <a href="why.html">Why He Matters</a>
         <a href="impact.html">Community Impact</a>
         <a href="about.html">About Us</a>
-        </nav>
+    <button id="theme-toggle" class="theme-toggle">
+    ☀ Light Mode
+</button>    
+    </nav>
     </header>
 
-    <section class="intro">
-        <h2>About the creators of this Website</h2>
-        <p>Yash Panchal, Ahil Patel, and Muhammad Kashif</p>
-
-        <a href="index.html" class="button">
-                ➜ Back Home
-               
-        </a>
-    </section>
     
+<section class="about-section">
+    <div class="about-heading">
+        <p class="eyebrow">BEHIND THE PROJECT</p>
+        <h1>MEET THE <span>CREATORS</span></h1>
+        <p>The students behind Local Legends.</p>
+    </div>
+
+    <div class="team-cards">
+        <div class="team-card">
+            <img src="images/Yash.jpg.png" alt="Yash Panchal" class="profile-photo">
+            <p class="team-role">MAIN CODER</p>
+            <h2>Yash Panchal</h2>
+            <p>I am a 7th-grade student at NCS who enjoys soccer and learning new skills. I worked on coding the website, creating its animations, and improving its overall design. This project helped me develop my coding skills, patience, and attention to detail.</p>
+        </div>
+
+        <div class="team-card">
+            <img src="images/Muhammad.jpg.png" alt="Muhammad Kashif" class="profile-photo">
+            <p class="team-role">SECONDARY CODER</p>
+            <h2>Muhammad Kashif</h2>
+            <p>I am a 7th-grade student at NCS who enjoys American football and spending time with friends. I helped with the website's coding and learned more about web development. I hope to own a 3D-printing business one day.</p>
+        </div>
+
+        <div class="team-card">
+            <img src="images/Ahil.jpg.png" alt="Ahil Patel" class="profile-photo">
+            <p class="team-role">MAIN DESIGNER & PRESENTER</p>
+            <h2>Ahil Patel</h2>
+            <p>I am a 7th-grade student at NCS who enjoys soccer and American football. I helped guide the website's design and served as the main presenter. This project taught me the importance of teamwork, creativity, and communication.</p>
+        </div>
+    </div>
+
+    <div class="about-message scroll-reveal slide-left">
+        <p class="eyebrow">OUR EXPERIENCE</p>
+        <h2>Built Through <span>Teamwork.</span></h2>
+        <p>Creating Local Legends gave us the opportunity to learn new skills, solve problems, and work together. Each team member contributed something different, and together we created a project that recognizes someone who has served our school community.</p>
+    </div>
+
+    <div class="sources-section scroll-reveal slide-right">
+        <p class="eyebrow">RESEARCH & ACKNOWLEDGMENTS</p>
+        <h2>Sources <span>Cited</span></h2>
+        <div class="source-item">
+            <h3>LinkedIn</h3>
+            <p>Background research regarding Bob Ragazzo.</p>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener">Visit LinkedIn →</a>
+        </div>
+        <div class="source-item">
+            <h3>ChatGPT</h3>
+            <p>AI assistance with brainstorming, writing, and website development.</p>
+            <a href="https://chatgpt.com/" target="_blank" rel="noopener">Visit ChatGPT →</a>
+        </div>
+    </div>
+
+    <div class="about-ending scroll-reveal slide-left">
+        <h2>Thank You for Visiting.</h2>
+        <a href="index.html" class="button">← BACK HOME</a>
+    </div>
+</section>
+
+<script>document.addEventListener("DOMContentLoaded",function(){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("active");observer.unobserve(entry.target);}});},{threshold:0.15});document.querySelectorAll(".scroll-reveal,.slide-left,.slide-right").forEach(el=>observer.observe(el));});</script>
 </body>
 </html>

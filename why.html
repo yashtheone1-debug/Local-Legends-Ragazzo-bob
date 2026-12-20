@@ -6,6 +6,10 @@
     <title>Why He Matters</title>
  <link rel="stylesheet" href="style.css">
 </head>
+
+<script>document.addEventListener("DOMContentLoaded",function(){const toggle=document.getElementById("theme-toggle");if(!toggle)return;const savedTheme=localStorage.getItem("website-theme");if(savedTheme==="light"){document.body.classList.add("light-mode");}function updateButton(){toggle.textContent=document.body.classList.contains("light-mode")?"☾ Dark Mode":"☀ Light Mode";}updateButton();toggle.addEventListener("click",function(){document.body.classList.toggle("light-mode");const theme=document.body.classList.contains("light-mode")?"light":"dark";localStorage.setItem("website-theme",theme);updateButton();});});</script>
+<div class="gold-particles"></div>
+<div class="scroll-meteor"></div><script>const meteor=document.querySelector(".scroll-meteor");function moveMeteor(){const maxScroll=document.documentElement.scrollHeight-window.innerHeight;const progress=maxScroll>0?window.scrollY/maxScroll:0;meteor.style.left=(window.innerWidth+50-progress*(window.innerWidth+200))+"px";}window.addEventListener("scroll",moveMeteor);window.addEventListener("resize",moveMeteor);moveMeteor();</script>
 <body>
     <header class="navbar">
         <a href="index.html" class="logo">
@@ -18,18 +22,53 @@
         <a href="why.html">Why He Matters</a>
         <a href="impact.html">Community Impact</a>
         <a href="about.html">About Us</a>
-        </nav>
+    <button id="theme-toggle" class="theme-toggle">
+    ☀ Light Mode
+</button>    
+    </nav>
     </header>
 
-    <section class="intro">
-        <h2>Why Ragazzo Bob matter</h2>
-        <p>Why does having Ragazzo Bob in our community matter?</p>
+   
+<section class="why-section">
+    <div class="why-heading">
+        <p class="eyebrow">A TRIBUTE TO SERVICE</p>
+        <h1>WHY HE <span>MATTERS</span></h1>
+        <p>Why does Constable Bob Ragazzo matter?</p>
+    </div>
 
-        <a href="impact.html" class="button">
-                ➜  What impact?
-               
-        </a>
-    </section>
-    
+    <div class="why-intro">
+        <h2>More Than a Job.<br><span>A Lasting Difference.</span></h2>
+        <p>Constable Bob Ragazzo matters because he represents the importance of safety, responsibility, and dedication within a school community. A school is more than just a place where students attend classes; it is a place where people learn, grow, build friendships, and create memories.</p>
+        <p>Having someone dedicated to helping protect that environment makes a meaningful difference. His approximately 23 years of service show how much commitment it takes to support a community over time.</p>
+    </div>
+
+    <div class="why-cards">
+        <div class="why-card">
+            <span>01</span>
+            <h3>Safety</h3>
+            <p>Helping maintain a safe school environment allows students and staff to focus on learning and being part of the community.</p>
+        </div>
+
+        <div class="why-card ">
+            <span>02</span>
+            <h3>Dedication</h3>
+            <p>Approximately 23 years of service demonstrate the importance of consistency, responsibility, and commitment.</p>
+        </div>
+
+        <div class="why-card">
+            <span>03</span>
+            <h3>Being There</h3>
+            <p>His presence reminds us that even everyday actions can make a meaningful difference in the lives of others.</p>
+        </div>
+    </div>
+
+    <div class="why-ending scroll-reveal slide-left">
+        <h2>Heroes Don't Always Wear Capes.</h2>
+        <p>Sometimes, the greatest impact comes from simply being there for others every day.</p>
+        <a href="impact.html" class="button">EXPLORE HIS IMPACT →</a>
+    </div>
+</section>
+
+    <script>document.addEventListener("DOMContentLoaded",function(){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("active");observer.unobserve(entry.target);}});},{threshold:0.15});document.querySelectorAll(".scroll-reveal,.slide-left,.slide-right").forEach(el=>observer.observe(el));});</script>
 </body>
 </html>

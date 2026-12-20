@@ -5,8 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hero Spotlight</title>
  <link rel="stylesheet" href="style.css">
+
 </head>
+
+<script>document.addEventListener("DOMContentLoaded",function(){const toggle=document.getElementById("theme-toggle");if(!toggle)return;const savedTheme=localStorage.getItem("website-theme");if(savedTheme==="light"){document.body.classList.add("light-mode");}function updateButton(){toggle.textContent=document.body.classList.contains("light-mode")?"☾ Dark Mode":"☀ Light Mode";}updateButton();toggle.addEventListener("click",function(){document.body.classList.toggle("light-mode");const theme=document.body.classList.contains("light-mode")?"light":"dark";localStorage.setItem("website-theme",theme);updateButton();});});</script>
+<div class="gold-particles"></div>
+<div class="scroll-meteor"></div><script>const meteor=document.querySelector(".scroll-meteor");function moveMeteor(){const maxScroll=document.documentElement.scrollHeight-window.innerHeight;const progress=maxScroll>0?window.scrollY/maxScroll:0;meteor.style.left=(window.innerWidth+50-progress*(window.innerWidth+200))+"px";}window.addEventListener("scroll",moveMeteor);window.addEventListener("resize",moveMeteor);moveMeteor();</script>
 <body>
+
     <header class="navbar">
         <a href="index.html" class="logo">
             Local<span>Legends</span>
@@ -18,28 +24,39 @@
         <a href="why.html">Why He Matters</a>
         <a href="impact.html">Community Impact</a>
         <a href="about.html">About Us</a>
-        </nav>
+    <button id="theme-toggle" class="theme-toggle">
+    ☀ Light Mode
+</button>    
+    </nav>
     </header>
 
-    <section class="intro" >
-        <p class="eyebrow" style="font-size: 60px;">
-            RAGAZZO BOB'S<br>
-              SPOTLIGHT</p>
+   
+<section class="hero-spotlight">
+    <div class="spotlight-heading">
+        <p class="eyebrow">A TRIBUTE TO SERVICE</p>
+        <h1>RAGAZZO <span>BOB</span></h1>
+        <p class="spotlight-subtitle">A LOCAL HERO SPOTLIGHT</p>
+    </div>
 
+    <div class="spotlight-layout">
+        <div class="spotlight-image">
+            <img src="images/Bob.jpg.png" alt="Constable Bob Ragazzo" class="bob-image">
+            <p>CONSTABLE BOB RAGAZZO</p>
+        </div>
 
+        <div class="spotlight-content scroll-reveal slide-left">
+            <h2>More Than a <span>Constable</span></h2>
+            <p>Constable Bob Ragazzo is more than just a school constable; he is an important member of the Newark Charter community. For approximately 23 years, he has dedicated his time and effort to helping protect the school and supporting the people within it.</p>
 
-        <h2>Constable Bob Ragazzo is more than just a school constable; he is an important member of the Newark Charter community. For approximately 23 years, he has dedicated his time and effort to helping protect the school and supporting the people within it.</h2>
-        <h2>His consistency, responsibility, and commitment make him someone worth recognizing. While many heroes are recognized for extraordinary accomplishments, Constable Ragazzo demonstrates that heroism can also be found in everyday actions.</h2>
-        <h2>Whether he is helping maintain a safe environment or simply being a familiar and supportive presence around campus, his contributions deserve appreciation. His years of service represent what it means to be dependable, hardworking, and dedicated to others.</h2>
+            <p>His consistency, responsibility, and commitment make him someone worth recognizing. While many heroes are recognized for extraordinary accomplishments, Constable Ragazzo demonstrates that heroism can also be found in everyday actions.</p>
 
+            <p>Whether he is helping maintain a safe environment or being a familiar and supportive presence around campus, his contributions deserve appreciation.</p>
 
-      
+            <a href="why.html" class="button">WHY HE MATTERS →</a>
+        </div>
+    </div>
+</section>
 
-        <a href="why.html" class="button">
-                ➜ Why he matters?
-               
-        </a>
-    </section>
-    
+    <script>document.addEventListener("DOMContentLoaded",function(){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("active");observer.unobserve(entry.target);}});},{threshold:0.15});document.querySelectorAll(".scroll-reveal,.slide-left,.slide-right").forEach(el=>observer.observe(el));});</script>
 </body>
 </html>

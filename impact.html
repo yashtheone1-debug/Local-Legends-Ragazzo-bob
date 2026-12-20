@@ -7,7 +7,10 @@
     <title>Community Impact of Ragazzo Bob</title>
  <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<script>document.addEventListener("DOMContentLoaded",function(){const toggle=document.getElementById("theme-toggle");if(!toggle)return;const savedTheme=localStorage.getItem("website-theme");if(savedTheme==="light"){document.body.classList.add("light-mode");}function updateButton(){toggle.textContent=document.body.classList.contains("light-mode")?"☾ Dark Mode":"☀ Light Mode";}updateButton();toggle.addEventListener("click",function(){document.body.classList.toggle("light-mode");const theme=document.body.classList.contains("light-mode")?"light":"dark";localStorage.setItem("website-theme",theme);updateButton();});});</script>
+<div class="gold-particles"></div>
+<div class="scroll-meteor"></div><script>const meteor=document.querySelector(".scroll-meteor");function moveMeteor(){const maxScroll=document.documentElement.scrollHeight-window.innerHeight;const progress=maxScroll>0?window.scrollY/maxScroll:0;meteor.style.left=(window.innerWidth+50-progress*(window.innerWidth+200))+"px";}window.addEventListener("scroll",moveMeteor);window.addEventListener("resize",moveMeteor);moveMeteor();</script>
+   <body>
     <header class="navbar">
         <a href="index.html" class="logo">
             Local<span>Legends</span>
@@ -19,24 +22,86 @@
         <a href="why.html">Why He Matters</a>
         <a href="impact.html">Community Impact</a>
         <a href="about.html">About Us</a>
-        </nav>
+    <button id="theme-toggle" class="theme-toggle">
+    ☀ Light Mode
+</button>    
+    </nav>
     </header>
 
-    <section class="intro">
-        <h1>Community impact</h1>
-        <h2>The Lifelong community impact of Ragazzo Bob</h2><h2>A Hero Who Makes a Difference Every Day</h2>
-        <h2>Constable Bob Ragazzo has made a lasting impact on the Newark Charter community through approximately 23 years of dedication and service.</h2>
-        <h2>Throughout his time at Newark Charter, he has helped create a safe, welcoming, and positive environment for students, teachers, and staff.</h2>
-        <h2>His presence around campus provides reassurance to students and helps maintain a sense of security throughout the school day.</h2>
-        <h2>Over the years, he has become a familiar face to generations of students, making him an important part of the school's identity.</h2>
-        <h2>His commitment goes beyond simply fulfilling his responsibilities; it demonstrates how one person's dedication can positively influence an entire community.</h2>
-
-
-        <a href="about.html" class="button">
-                ➜ Who made this site
-               
-        </a>
-    </section>
     
+<section class="impact-section">
+    <div class="impact-heading">
+        <p class="eyebrow">A TRIBUTE TO SERVICE</p>
+        <h1>HIS COMMUNITY <span>IMPACT</span></h1>
+        <p>One person. Years of dedication. A lasting difference.</p>
+    </div>
+
+    <div class="impact-intro">
+        <div class="impact-number">
+            <h2>23</h2>
+            <p>YEARS OF SERVICE</p>
+        </div>
+        <div class="impact-text">
+            <h2>A Lasting <span>Influence</span></h2>
+            <p>Constable Bob Ragazzo has made a lasting impact on the Newark Charter community through approximately 23 years of dedication and service.</p>
+            <p>Throughout his time at Newark Charter, he has helped create a safe, welcoming, and positive environment for students, teachers, and staff.</p>
+            <p>His presence around campus provides reassurance to students and helps maintain a sense of security throughout the school day.</p>
+        </div>
+    </div>
+
+    <div class="impact-timeline">
+        <h2>THE IMPACT OF <span>EVERYDAY SERVICE</span></h2>
+        <div class="timeline-item scroll-reveal slide-right">
+            <span>01</span>
+            <div>
+                <h3>Safety & Security</h3>
+                <p>Helping maintain a secure environment where students and staff can focus on learning and working.</p>
+            </div>
+        </div>
+        <div class="timeline-item scroll-reveal slide-right">
+            <span>02</span>
+            <div>
+                <h3>A Familiar Presence</h3>
+                <p>Over the years, he has become a familiar face to generations of students and an important part of school life.</p>
+            </div>
+        </div>
+        <div class="timeline-item scroll-reveal slide-right">
+            <span>03</span>
+            <div>
+                <h3>Commitment to Community</h3>
+                <p>His years of service demonstrate how one person's dedication can positively influence an entire community.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="impact-quotes">
+        <p class="eyebrow">WORDS THAT REPRESENT HIS SERVICE</p>
+        <h2>A MESSAGE OF <span>DEDICATION</span></h2>
+        <p class="quote-note">The following are fictional, illustrative quotes created for this school project. They are not verified statements by Bob Ragazzo.</p>
+
+        <div class="quote-grid">
+            <div class="quote-card">
+                <span>“</span>
+                <p>My goal has always been to help make Newark Charter a place where everyone feels welcome and safe.</p>
+            </div>
+            <div class="quote-card">
+                <span>“</span>
+                <p>The little things you do every day can have the biggest impact on someone's life.</p>
+            </div>
+            <div class="quote-card">
+                <span>“</span>
+                <p>Seeing students grow and succeed is one of the most rewarding parts of serving a school community.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="impact-ending scroll-reveal slide-left">
+        <h2>One Person Can Make a Difference.</h2>
+        <p>Years of dedication can leave a lasting mark on an entire community.</p>
+        <a href="about.html" class="button">MEET THE CREATORS →</a>
+    </div>
+</section>
+
+    <script>document.addEventListener("DOMContentLoaded",function(){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("active");observer.unobserve(entry.target);}});},{threshold:0.15});document.querySelectorAll(".scroll-reveal,.slide-left,.slide-right").forEach(el=>observer.observe(el));});</script>
 </body>
 </html>
