@@ -11,6 +11,7 @@
 <div class="gold-particles"></div>
 <div class="scroll-meteor"></div><script>const meteor=document.querySelector(".scroll-meteor");function moveMeteor(){const maxScroll=document.documentElement.scrollHeight-window.innerHeight;const progress=maxScroll>0?window.scrollY/maxScroll:0;meteor.style.left=(window.innerWidth+50-progress*(window.innerWidth+200))+"px";}window.addEventListener("scroll",moveMeteor);window.addEventListener("resize",moveMeteor);moveMeteor();</script>
    <body>
+    <div class="reading-progress" id="readingProgress"></div>
     <header class="navbar">
         <a href="index.html" class="logo">
             Local<span>Legends</span>
@@ -103,5 +104,6 @@
 </section>
 
     <script>document.addEventListener("DOMContentLoaded",function(){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("active");observer.unobserve(entry.target);}});},{threshold:0.15});document.querySelectorAll(".scroll-reveal,.slide-left,.slide-right").forEach(el=>observer.observe(el));});</script>
+<script>window.addEventListener("scroll", function() {const scrollTop = document.documentElement.scrollTop;   const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;const progress = (scrollTop / scrollHeight) * 100;    document.getElementById("readingProgress").style.width = progress + "%";});</script>
 </body>
 </html>

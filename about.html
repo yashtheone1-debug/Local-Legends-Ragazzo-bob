@@ -11,6 +11,7 @@
 <div class="gold-particles"></div>
 <div class="scroll-meteor"></div><script>const meteor=document.querySelector(".scroll-meteor");function moveMeteor(){const maxScroll=document.documentElement.scrollHeight-window.innerHeight;const progress=maxScroll>0?window.scrollY/maxScroll:0;meteor.style.left=(window.innerWidth+50-progress*(window.innerWidth+200))+"px";}window.addEventListener("scroll",moveMeteor);window.addEventListener("resize",moveMeteor);moveMeteor();</script>
 <body>
+    <div class="reading-progress" id="readingProgress"></div>
 <header class="navbar">
         <a href="index.html" class="logo">
             Local<span>Legends</span>
@@ -38,21 +39,21 @@
 
     <div class="team-cards">
         <div class="team-card">
-            <img src="images/Yash.jpg.png" alt="Yash Panchal" class="profile-photo">
+            <img src="Yash.jpg.png" alt="Yash Panchal" class="profile-photo">
             <p class="team-role">MAIN CODER</p>
             <h2>Yash Panchal</h2>
             <p>I am a 7th-grade student at NCS who enjoys soccer and learning new skills. I worked on coding the website, creating its animations, and improving its overall design. This project helped me develop my coding skills, patience, and attention to detail.</p>
         </div>
 
         <div class="team-card">
-            <img src="images/Muhammad.jpg.png" alt="Muhammad Kashif" class="profile-photo">
+            <img src="Muhammad.jpg.png" alt="Muhammad Kashif" class="profile-photo">
             <p class="team-role">SECONDARY CODER</p>
             <h2>Muhammad Kashif</h2>
-            <p>I am a 7th-grade student at NCS who enjoys American football and spending time with friends. I helped with the website's coding and learned more about web development. I hope to own a 3D-printing business one day.</p>
+            <p>Hi, my name is Muhammad, and I enjoy playing football and collecting watches and cologne. My goal in BPA is to make it to Nationals and learn important skills that will help me become more successful in the future. I contributed to the project by helping identify and fix bugs, as well as making the website look clean, organized, and professional.</p>
         </div>
 
         <div class="team-card">
-            <img src="images/Ahil.jpg.png" alt="Ahil Patel" class="profile-photo">
+            <img src="Ahil.jpg.png" alt="Ahil Patel" class="profile-photo">
             <p class="team-role">MAIN DESIGNER & PRESENTER</p>
             <h2>Ahil Patel</h2>
             <p>I am a 7th-grade student at NCS who enjoys soccer and American football. I helped guide the website's design and served as the main presenter. This project taught me the importance of teamwork, creativity, and communication.</p>
@@ -87,5 +88,6 @@
 </section>
 
 <script>document.addEventListener("DOMContentLoaded",function(){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("active");observer.unobserve(entry.target);}});},{threshold:0.15});document.querySelectorAll(".scroll-reveal,.slide-left,.slide-right").forEach(el=>observer.observe(el));});</script>
+<script>window.addEventListener("scroll", function() {const scrollTop = document.documentElement.scrollTop;   const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;const progress = (scrollTop / scrollHeight) * 100;    document.getElementById("readingProgress").style.width = progress + "%";});</script>
 </body>
 </html>
